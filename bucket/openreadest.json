@@ -1,10 +1,10 @@
 {
-    "version": "0.9.103",
+    "version": "0.9.104",
     "description": "Unofficial Readest fork focused on local reading with WebDAV sync, repackaged as a portable build (Tauri/WebView2, 64-bit Windows).",
     "homepage": "https://github.com/luyishui/OpenReadest",
     "license": "AGPL-3.0",
-    "url": "https://github.com/linkcccp/scoop-linkcccp/releases/download/openreadest-v0.9.103/openreadest-0.9.103.zip",
-    "hash": "sha256:59bb7251a764ce8b81d3ac7bf5fa2ef4e7a8079ca3d2176396bb421b8a516064",
+    "url": "https://github.com/linkcccp/scoop-linkcccp/releases/download/openreadest-v0.9.104/openreadest-0.9.104.zip",
+    "hash": "sha256:82e93494611e741e6cfb124ffdf6279e5315dea45a6a3aec627eb9c3df7a28cc",
     "bin": "openreadest.exe",
     "shortcuts": [
         [
